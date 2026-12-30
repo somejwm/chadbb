@@ -1,0 +1,13 @@
+/out/
+/Android/out/
+/Android/app/src/main/assets/
+/Android/app/src/main/res/
+**/.local-test-keys/
+*.jks
+*.p12
+*.key
+*.keystore
+*.apk
+*.idsig
+node_modules/
+.DS_Store

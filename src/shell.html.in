@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src data: blob:; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#101110">
+<title>ChadBB · Full Body</title>
+<style>
+@@fonts@@
+:root{--face:url(@@face@@);--photo:url(@@chad@@)}
+@@css@@
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="logo"><span class="face"></span><span>Chad<b>BB</b></span></div>
+  <nav aria-label="Workout tools">
+    <button data-do="reels"><span data-icon="film"></span>Charles</button>
+    <button data-do="browse"><span data-icon="grid"></span>Library</button>
+    <button data-do="history"><span data-icon="book"></span>Logbook</button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <div id="program">
+    <div class="hero">
+      <div class="eyebrow"><i></i> Two-day program</div>
+      <h1>Full Body<span>.</span></h1>
+      <div class="tabs" role="group" aria-label="Choose workout">
+        <button data-do="day" data-val="A">Workout A</button>
+        <button data-do="day" data-val="B">Workout B</button>
+      </div>
+    </div>
+    <div id="progress"></div>
+  </div>
+  <section id="queue" aria-label="Workout exercises"></section>
+  <section id="active" aria-label="Selected exercise">
+    <div id="clip"></div>
+    <div id="details"></div>
+  </section>
+</main>
+<footer class="wrap">
+  <div>Exercise data by <a href="https://movekit.com/" target="_blank" rel="noopener">MoveKit</a> ·
+    <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Selected fields</div>
+  <div>10 illustrated exercises · Saved on this device</div>
+</footer>
+<dialog id="panel" aria-labelledby="panel-title"></dialog>
+<div id="notice" role="status"></div>
+<noscript>Enable JavaScript to use the workout and exercise library.</noscript>
+<script type="text/plain" id="restReel">@@restReel@@</script>
+<script type="text/plain" id="curlsReel">@@curlsReel@@</script>
+<script type="application/json" id="catalog">@@catalog@@</script>
+<script>
+@@app@@
+</script>
+<!-- Bundled typefaces
+@@licenses@@
+-->
+<script>document.addEventListener("bb-suspend",()=>{if(panel.open)panel.close()});</script></body>
+</html>
